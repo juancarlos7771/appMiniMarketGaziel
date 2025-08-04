@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "480714319883",
+    "firebase_url": "https://appminimarket-42b1c-default-rtdb.firebaseio.com",
+    "project_id": "appminimarket-42b1c",
+    "storage_bucket": "appminimarket-42b1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480714319883:android:fea997d19d78ae99bb7f0e",
+        "android_client_info": {
+          "package_name": "com.campodonico.appminimarket"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "480714319883-kg8sr4tp41148h2e8mrqjc6bm3tk142r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.campodonico.appminimarket",
+            "certificate_hash": "bceeb380d917171cc6e31b0a291c7426a18121b5"
+          }
+        },
+        {
+          "client_id": "480714319883-d3s0ekg02bvq734rmcvq6un33npv9l3m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCEM3WFgr0rSKNM1NEFtYh6RiRMaHA6BI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "480714319883-d3s0ekg02bvq734rmcvq6un33npv9l3m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
